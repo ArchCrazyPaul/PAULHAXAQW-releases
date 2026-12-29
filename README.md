@@ -4,11 +4,13 @@ PAULHAX (PAULHAXAQW) is an AQW bot app for Android with `.gbot` support, maintai
 
 **[Download](https://github.com/ArchCrazyPaul/PAULHAXAQW-releases/releases)** · **[Discord](https://discord.gg/deAT99XHyJ)**
 
+
 ## Screenshots
 
 | Login screen and floating menu | Bot Manager (`.gbot`) |
 |---|---|
-| ![PAULHAX login screen and floating menu](docs/screenshots/overview-about.jpg) | ![PAULHAX Bot Manager](docs/screenshots/bot-manager.jpg) |
+| ![PAULHAX Login](./overview-about.jpg) | ![PAULHAX Bot Manager](./bot-manager.jpg) |
+
 
 ## Quick start
 
