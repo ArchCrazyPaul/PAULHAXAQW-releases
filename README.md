@@ -1,6 +1,6 @@
 # PAULHAXAQW-release
 
-PAULHAX (PAULHAXAQW) is an AQW bot app for Android with `.gbot` support, maintained by **Paulhax**. It is a modified version of [Grimlite Ri](https://github.com/Froztt13/Grimlite-Ri) by Froztt13 and contributors.
+PAULHAX (PAULHAXAQW) is an AQW bot app for Android with `.gbot` support, maintained by **Paulhax**. It is a modified version of [Grimlite Rev]([https://github.com/GentleGanku/GrimliteRev/releases]).
 
 **[Download](https://github.com/ArchCrazyPaul/PAULHAXAQW-releases/releases)** · **[Discord](https://discord.gg/deAT99XHyJ)**
 
