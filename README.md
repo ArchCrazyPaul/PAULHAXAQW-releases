@@ -40,4 +40,4 @@ Discord: <https://discord.gg/deAT99XHyJ>
 
 ## Disclaimer
 
-*AdventureQuest Worlds* belongs to Artix Entertainment, LLC. PAULHAX is unofficial and not affiliated with or endorsed by Artix Entertainment, Grimlite Ri or Grimlite Rev.
+*AdventureQuest Worlds* belongs to Artix Entertainment, LLC. PAULHAX is unofficial and not affiliated with or endorsed by Artix Entertainment, Grimlite Rev.
